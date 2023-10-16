@@ -92,7 +92,7 @@ After adding the check, some special logic needs to be performed in order to dec
     - If no checks are currently processing for the applicant
     - Submit the next ready check (if one exists) in FIFO order to Onfido.
 
-A **ready** check is any check that satisfies the multi-side document requirements of the documents in the check. This extension marks these shecks with the status PENDING.
+A **ready** check is any check that satisfies the multi-side document requirements of the documents in the check. This extension marks these checks with the status PENDING.
 
 ## Onfido webhook endpoint
 
