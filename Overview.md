@@ -1,4 +1,4 @@
-# Overview
+## Introduction
 
 The Onfido extension uses the Onfido services to perform document verification in Rehive. The current implementation only support document verification.
 
