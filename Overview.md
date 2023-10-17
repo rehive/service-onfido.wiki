@@ -1,6 +1,6 @@
 ## Introduction
 
-The Onfido extension uses the Onfido services to perform document verification in Rehive. The current implementation only support document verification.
+The Onfido extension uses the Onfido services to perform document verification in Rehive. The current implementation only supports document verification.
 
 **NOTE: This extension is using the new document-type resources instead of the static document types. This means it will only function in a company that has enabled this feature on the Platform.**
 
