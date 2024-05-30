@@ -116,12 +116,6 @@ The task queue processes events asynchronously. If the event is `check.completed
 
 # Notes:
 
-There are some issues with using Onfido:
-
-1. Onfido has very restrictive sandbox throttling rules.
+- Onfido has very restrictive sandbox throttling rules.
     - 1 request per second with a burst of 2 requests. 30 requests per minute total.
-    - As such we have had to take into account the possibility that an Onfido request could fail at any arbitrary point. This is probably good practice generally, but it does make prototypes or phase 1 implementations significantly harder.
-2. The full list of Onfido document types are not clearly documented.
-3. You cannot create a check if there is a currently ongoing check on an applicant already.
-    - This means we have to manage the check processing queue ourselves.
-    - Similar to point 1, this is good practice but makes prototyping harder.
+    - As such, the extension has to take into account the possibility that an Onfido request could fail at any arbitrary point.
