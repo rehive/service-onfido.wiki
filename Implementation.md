@@ -1,8 +1,4 @@
-## Introduction
-
-The Onfido extension uses the Onfido services to perform document verification in Rehive. The current implementation only supports document verification.
-
-**NOTE: This extension is using the new document-type resources instead of the static document types. This means it will only function in a company that has enabled this feature on the Platform.**
+## Implementation
 
 The database models:
 - Company - stores companies and their Onfido configuration.
@@ -18,7 +14,7 @@ The extension has the following base endpoints:
 - /activate/ : handles activation of the extension.
 - /deactivate/ : handles deactivation of the extension.
 
-The extension's primary functionality is handled via the following endpoints:
+The extension's primary functionality is handled via the following resources:
 
 ## Document-types endpoints
 
