@@ -1,5 +1,3 @@
-## Implementation
-
 The database models:
 - Company - stores companies and their Onfido configuration.
 - User - stores Platform users and a mapping to their Onfido applicant.
