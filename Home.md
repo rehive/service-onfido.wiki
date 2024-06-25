@@ -16,7 +16,7 @@ Each company using the extension must have the following:
     - Live photos
     - Live videos
 - The Onfido extension has a naive approach to verification evaluation:
-    - Only documents recorded a `clear` are marked as `verified`.
+    - Only documents marked by Onfido as `clear` are marked as `verified` on the Platform.
     - All other Onfido statuses (`rejected`, `suspected`, `caution`) are marked as `declined`.
 
 
